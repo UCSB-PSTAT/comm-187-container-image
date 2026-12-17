@@ -16,6 +16,7 @@ RUN conda install -y \
     seaborn \
     otter-grader \
     openpyxl \
+    nbgitpuller \
     nltk \
     r-here \
     r-jtools \
