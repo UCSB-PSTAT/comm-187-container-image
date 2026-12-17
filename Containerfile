@@ -15,12 +15,13 @@ RUN conda install -y \
     scipy \
     seaborn \
     otter-grader \
+    openpyxl \
     nltk \
     r-here \
     r-jtools \
     r-psych \
-    r-tidyr && \
-    conda clean --all
+    r-tidyr \
+    && conda clean --all
 
 # ltm is on Conda's website, but mamba can't find it, so install via R. 
 RUN R -e "install.packages(c('ltm'), repos = 'https://cloud.r-project.org/', Ncpus = parallel::detectCores())"
